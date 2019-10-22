@@ -1,0 +1,37 @@
+# USB MicroB connector
+
+## Virtical
+
+Molex 105133-0031, 105133-0001, 105133-0011, Wurth Elektronik 614105150721
+
+## Signal level converter
+
+TI SN74LVC1T45DBVR (bidirectional) or 2x SN74LV1T126 (unidirectional with 3-state)
+
+Original was TXS0102. It has +/-50mA for Continuous output current. But two above have only +/-25mA.
+
+## SMD parts size
+
+0805.
+
+## LED
+
+Pmod power monitor, Level converter power monitor and Servo power monitor.
+
+## Servo motor connector
+
+ZH type
+
+## Voltage regulator (level converter)
+
+T.B.D.
+
+OnSemi MC7805CDTRKG previously.
+
+## Voltage regulator (servo motor)
+
+TI TPS565201DDCT
+
+## Power connector
+
+JST B2P-VH 2x3.96mm_Vertical
