@@ -32,7 +32,11 @@ OnSemi MC7805CDTRKG previously.
 
 TI TPS565201DDCT
 
-Use EN pin to disable power supply
+Use EN pin to disable power supply (Take care about power input from servo connector. Absolute maximum of VFB is 6.5V via R(vfb).).
+
+External inductor required.
+
+Refer EVM layout.
 
 # Power connector
 
