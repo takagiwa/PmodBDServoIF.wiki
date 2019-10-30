@@ -6,13 +6,13 @@ Molex 105133-0031, 105133-0001, 105133-0011, Wurth Elektronik 614105150721
 
 # Signal level converter
 
-TI SN74LVC1T45DBVR (bidirectional) or 2x SN74LV1T126 (unidirectional with 3-state)
+TI SN74LVC1T45DBVR (bidirectional) ~~or 2x SN74LV1T126 (unidirectional with 3-state)~~
 
 Original was TXS0102. It has +/-50mA for Continuous output current. But two above have only +/-25mA.
 
 # SMD parts size
 
- 0805.
+_ 0805.
 
 # LED
 
