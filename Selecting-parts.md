@@ -24,9 +24,9 @@ ZH type
 
 # Voltage regulator (level converter)
 
-T.B.D.
+OnSemi MC7805CDTRKG.
 
-OnSemi MC7805CDTRKG previously.
+TI SOC type not supports 12V Vin.
 
 # Voltage regulator (servo motor)
 
