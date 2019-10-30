@@ -26,6 +26,8 @@ ZH type
 
 OnSemi MC7805CDTRKG.
 
+needs 0.33uF pol on input and 0.1uF or lower on output.
+
 TI SOC type not supports 12V Vin.
 
 # Voltage regulator (servo motor)
@@ -36,7 +38,16 @@ Use EN pin to disable power supply (Take care about power input from servo conne
 
 External inductor required.
 
-Refer EVM layout.
+Refer EVM layout http://www.ti.com/jp/lit/an/slva922/slva922.pdf
+
+10kohm to EN. 
+
+Vout = 0.76 * (1+R1/R2) = 7.
+
+7 / 0.76 = 1 + R1/R2
+
+(7/0.76)-1 = R1/R2 = 8.2105
+
 
 # Power connector
 
