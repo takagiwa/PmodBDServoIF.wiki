@@ -50,7 +50,7 @@ Vout = 0.76 * (1+R1/R2) = 7.
 
 L1 = 3.3 or ~4.7uH
 
-C8+C9 = 20 ~ 68uF
+C8+C9 (output) = 20 ~ 68uF
 
 ceramic 10u+10u+0.1u for input
 
