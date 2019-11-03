@@ -1,5 +1,7 @@
 # USB MicroB connector
 
+mainly for single ended, half duplex. without power supply for servo motor but need level converter.
+
 ## Virtical
 
 Molex 105133-0031, 105133-0001, 105133-0011, Wurth Elektronik 614105150721
